@@ -1,7 +1,7 @@
-# Graphy LitCoder Automation (Quiz Simulator)
+# Graphy Automation (Quiz Simulator)
 
 ## Overview
-Graphy LitCoder Automation is a standalone Python tool designed to automate the process of navigating and taking courses on the LitCoder platform (hosted on Graphy). 
+Graphy Automation is a standalone Python tool designed to automate the process of navigating and taking courses on the LitCoder platform (hosted on Graphy). 
 
 This tool completely bypasses the need for manual interaction by launching a background Google Chrome session with your existing profile. It systematically scans for incomplete articles and quizzes, parses the questions, and uses the **Groq API** with the `llama-3.3-70b-versatile` model to logically deduce the correct answer.
 
@@ -14,11 +14,11 @@ This tool completely bypasses the need for manual interaction by launching a bac
 ## How to Use
 1. Clone the repository.
 2. Install dependencies: `pip install -r requirements.txt` (or pipenv/poetry equivalent).
-3. Ensure you have an active Google Chrome profile logged into LitCoder.
+3. Ensure you have an active Google Chrome profile logged into graphy.
 4. Set up your `.env` file with your `GROQ_API_KEY`.
 5. Run the script with the URL of the course you wish to automate:
    ```bash
-   python quiz_solver.py "https://litcoder.graphy.com/s/courses/YOUR_COURSE_ID/take"
+   python quiz_solver.py "https://xyz.graphy.com/s/courses/YOUR_COURSE_ID/take"
    ```
 
 **Disclaimer**: This project is for educational purposes only. Do not use this tool to violate the Terms of Service of any platform.
